@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+skills/*/state/
+skills/*/data/
+skills/*/test-results/
+skills/*/*.local.json

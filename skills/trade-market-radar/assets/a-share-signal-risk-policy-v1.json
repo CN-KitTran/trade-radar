@@ -1,0 +1,18 @@
+{
+  "policy_ref": "a-share-signal-baseline-v1",
+  "policy_type": "NON_PERSONAL_SIGNAL_BASELINE",
+  "status": "ACTIVE",
+  "market": "A_SHARE",
+  "decision_scope": "SIGNAL_ONLY",
+  "position_sizing": "NOT_PROVIDED",
+  "same_day_exit_assumption": "T_PLUS_ONE_RESTRICTED",
+  "entry_ready_requires": [
+    "VALID_HEALTH",
+    "FRESH_STOCK_DOMAIN",
+    "TRADABLE",
+    "THESIS_TRIGGER_SATISFIED",
+    "RISK_ENVELOPE_NOT_EXCEEDED",
+    "NO_UNRESOLVED_CRITICAL_RISK_FACT",
+    "POSITIVE_FORWARD_EDGE"
+  ]
+}
